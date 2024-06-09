@@ -1,18 +1,18 @@
 # MANIFEST CATLLAR VERD NO HUB 
 
-### Des de la Plataforma “CATLLAR VERD NO HUB ” volem denunciar que el projecte conegut TARRAGONA FOOTBALL CENTER o TARRAGONA HUB, presentat per la iniciativa privada TARRACO SPORTS GESTIÓ INTEGRAL SL, no és un projecte necessari per al territori del Camp de Tarragona en la ubicació projectada, i que la seva implantació només portarà més desigualtats econòmiques, laborals i socials i, sobretot, provocarà un greu impacte ambiental. 
-### Aquest és el projecte en xifres : 
+## Des de la Plataforma “CATLLAR VERD NO HUB ” volem denunciar que el projecte conegut TARRAGONA FOOTBALL CENTER o TARRAGONA HUB, presentat per la iniciativa privada TARRACO SPORTS GESTIÓ INTEGRAL SL, no és un projecte necessari per al territori del Camp de Tarragona en la ubicació projectada, i que la seva implantació només portarà més desigualtats econòmiques, laborals i socials i, sobretot, provocarà un greu impacte ambiental. 
 
-### * 9 Camps de futbol``````
-### * 2.700 m2 de graderies i vestuaris``````
-### * 1 piscina``````
-### * +300 places de pàrquing``````
-### * 1 estació elèctrica``````
-### * 1 estació depuradora que vertirà al Torrent de la Mora``````
+## Aquest és el projecte en xifres : 
+
+* 9 Camps de futbol``````
+* 2.700 m2 de graderies i vestuaris``````
+* 1 piscina``````
+* +300 places de pàrquing``````
+* 1 estació elèctrica``````
+* 1 estació depuradora que vertirà al Torrent de la Mora``````
 
 
-
-## # És el Col·legi Sant Pau Apòstol escola verda?
+És el Col·legi Sant Pau Apòstol escola verda?
 
 ### Com és que el Col·legi Sant Pau Apòstol -amb el segell d’escola verda compromesa amb la sostenibilitat - participa en un projecte privat, conduent a la intervenció desmesurada d’una zona amb un alt valor estratègic mediambiental com és l’Anella Verda de Tarragona?. Estan d’acord i informats que el que es pretén és la destrucció d’un medi natural i substituir-lo per 9 camps de gespa artificial?. 
 ### Potser no volen saber que al desembre del 2019 es publica el Pacte Verd Europeu, un full de ruta destinat a dotar a la UE d’una economia sostenible establint un pla d’acció per impulsar un ús eficient dels recursos naturals mitjançant el pas a una economia neta i circular i restaurar la biodiversitat. En aquests full de ruta es fa menció específica a la preservació i restabliment dels ecosistemes i la biodiversitat. Per tant, el present projecte planteja eliminar determinada massa forestal – que titllen de “poc definida e impenetrable” i, per compensar la tala arbitrària, volen plantar espècies autòctones però sense considerar la maduresa de la massa a eliminar. 
