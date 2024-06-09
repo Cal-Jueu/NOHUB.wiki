@@ -4,12 +4,12 @@
 
 ## Aquest és el projecte en xifres : 
 
-* 9 Camps de futbol``````
-* 2.700 m2 de graderies i vestuaris``````
-* 1 piscina``````
-* +300 places de pàrquing``````
-* 1 estació elèctrica``````
-* 1 estació depuradora que vertirà al Torrent de la Mora``````
+## * 9 Camps de futbol``````
+## * 2.700 m2 de graderies i vestuaris``````
+## * 1 piscina``````
+## * +300 places de pàrquing``````
+## * 1 estació elèctrica``````
+## * 1 estació depuradora que vertirà al Torrent de la Mora``````
 
 
 És el Col·legi Sant Pau Apòstol escola verda?
